@@ -56,7 +56,7 @@ export default function LandingPage() {
       background={{
         variant: "gradient-bars",
       }}
-      title="Windy Hair Salon Original"
+      title="Windy Hair Salon"
       description="Providing exceptional hair styling, digital perms, and layered cuts in Austin for over 20 years. Experience professional technique in a friendly environment."
       buttons={[
         {
